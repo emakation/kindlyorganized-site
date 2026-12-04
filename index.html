@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kindly Organized — Minimalist Printable & Fillable PDF Execution System</title>
+  <meta name="description" content="Zero-ink-waste monochrome printable and interactive fillable PDF planners for 2027. Includes US Letter & A4, weekly execution, deep work, personal cashflow, and the 10-Minute Setup Playbook." />
+  <link rel="canonical" href="https://kindlyorganized.com/" />
+
+  <meta property="og:title" content="Kindly Organized — Minimalist Execution System (Printable + Fillable PDFs)" />
+  <meta property="og:description" content="Turn 90-day goals into daily finished work. 6 packs ($59.99 value) for $27. US Letter + A4 in Print-Ready & Interactive Fillable PDFs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kindlyorganized.com/" />
+  <meta property="og:image" content="https://kindlyorganized.com/assets/mockups/hero_desk_flatlay.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Minimalist Execution System Complete Bundle (6 Packs)",
+    "description": "6-pack monochrome printable and interactive fillable PDF productivity, 2027 calendar, deep work, client execution, personal cashflow, and 10-minute setup playbook bundle in US Letter and A4 sizes.",
+    "brand": { "@type": "Brand", "name": "Kindly Organized" },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "27.00",
+      "availability": "https://schema.org/InStock",
+      "url": "https://kindlyorganized.gumroad.com/l/iiakiy"
+    }
+  }
+  </script>
+
+  <!-- Google Analytics 4 (Replace G-XXXXXXXXXX with your Measurement ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+
+    function trackCheckout(packName, priceVal) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'gumroad_click', {
+          event_category: 'ecommerce',
+          event_label: packName,
+          value: priceVal,
+          currency: 'USD'
+        });
+      }
+    }
+  </script>
+
+  <!-- Gumroad Overlay Checkout -->
+  <script src="https://gumroad.com/js/gumroad.js"></script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f6f6;
+      --ink: #111111;
+      --ink-muted: #4a4a4a;
+      --border: #111111;
+      --border-light: #d4d4d4;
+      --max-w: 1140px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar {
+      background: var(--ink);
+      color: #fff;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 9px 16px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-light);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .nav-links { display: flex; gap: 22px; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 13px 22px;
+      border: 1.5px solid var(--ink);
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+      text-align: center;
+    }
+    .btn:hover { background: #fff; color: var(--ink); }
+    .btn-outline { background: #fff; color: var(--ink); }
+    .btn-outline:hover { background: var(--ink); color: #fff; }
+    .btn-sm { padding: 8px 14px; font-size: 12px; }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 60px;
+      border-bottom: 1px solid var(--border-light);
+      background: var(--surface);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--ink);
+      padding: 4px 10px;
+      margin-bottom: 16px;
+      background: #fff;
+    }
+    h1 {
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+    .hero-sub {
+      font-size: 16px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+    .spec-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      background: #fff;
+      border: 1px solid var(--border-light);
+      padding: 5px 10px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .price-note { font-size: 13px; color: var(--ink-muted); }
+    .price-note s { color: #777; }
+
+    .hero-visual {
+      background: #fff;
+      border: 1.5px solid var(--ink);
+      padding: 14px;
+    }
+    .hero-visual img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #efefef;
+    }
+    .hero-caption {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding-top: 10px;
+      margin-top: 10px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    section { padding: 60px 0; border-bottom: 1px solid var(--border-light); }
+    .sec-head { max-width: 680px; margin-bottom: 32px; }
+    .sec-head h2 {
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+    }
+    .sec-head p { color: var(--ink-muted); font-size: 15px; }
+
+    /* Thumbnail Grid */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      background: #fff;
+      border: 1px solid var(--ink);
+      padding: 7px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--ink); color: #fff; }
+    .pages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .page-thumb {
+      border: 1px solid var(--border-light);
+      background: #fff;
+      padding: 10px;
+      transition: border-color 0.15s;
+    }
+    .page-thumb:hover { border-color: var(--ink); }
+    .thumb-frame {
+      aspect-ratio: 8.5 / 11;
+      background: var(--surface);
+      border: 1px solid #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 8px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--ink-muted);
+      padding: 6px;
+    }
+    .thumb-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #fff;
+    }
+    .page-thumb h4 { font-size: 12px; font-weight: 700; line-height: 1.3; }
+    .page-thumb small { font-size: 11px; color: var(--ink-muted); }
+
+    /* Lead Magnet */
+    .lead-box {
+      background: var(--surface);
+      border: 1.5px solid var(--ink);
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .lead-box h3 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+    .lead-box p { font-size: 14px; color: var(--ink-muted); margin-bottom: 12px; }
+    .lead-form { display: flex; flex-direction: column; gap: 10px; }
+    .lead-form input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--ink);
+      font-size: 14px;
+      background: #fff;
+    }
+    .lead-status { font-size: 12px; font-weight: 600; min-height: 18px; }
+
+    /* Comparison & 3-Col */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .compare-card {
+      border: 1px solid var(--border-light);
+      padding: 26px;
+      background: #fff;
+    }
+    .compare-card.winner {
+      border: 1.5px solid var(--ink);
+      background: var(--surface);
+    }
+    .compare-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 14px; }
+    .compare-card ul { list-style: none; display: grid; gap: 10px; font-size: 14px; }
+
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .info-card {
+      border: 1px solid var(--border-light);
+      padding: 20px;
+      background: #fff;
+    }
+    .info-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border: 1px solid #e0e0e0;
+      margin-bottom: 12px;
+      background: var(--surface);
+    }
+    .info-card .step-num {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .info-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; }
+    .info-card p { font-size: 14px; color: var(--ink-muted); }
+
+    /* Catalog */
+    .pack-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .pack-card {
+      border: 1px solid var(--border-light);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #fff;
+    }
+    .pack-card.featured { border: 1.5px solid var(--ink); background: var(--surface); }
+    .pack-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .pack-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .pack-price { font-size: 18px; font-weight: 800; }
+    .pack-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; line-height: 1.3; }
+    .pack-card p { font-size: 13px; color: var(--ink-muted); margin-bottom: 16px; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 10px; max-width: 820px; }
+    details {
+      border: 1px solid var(--border-light);
+      padding: 16px 18px;
+      background: #fff;
+    }
+    summary { font-weight: 700; font-size: 15px; cursor: pointer; }
+    details p { margin-top: 10px; font-size: 14px; color: var(--ink-muted); }
+
+    footer {
+      padding: 36px 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+      background: var(--surface);
+    }
+    .footer-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      border: 1px solid var(--border-light);
+      padding: 22px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .review-card blockquote {
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .review-author {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .review-author strong {
+      color: var(--ink);
+      display: block;
+    }
+
+/* Social Proof / Verified Buyer Reviews */
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      border: 1px solid var(--border-light);
+      padding: 22px;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .review-card blockquote {
+      font-size: 14px;
+      color: var(--ink);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .review-author {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .review-author strong {
+      color: var(--ink);
+      display: block;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .lead-box, .compare-grid, .three-col, .pack-grid, .review-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links a:not(.btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    Minimal Ink Monochrome PDFs &bull; US Letter + A4 &bull; Print-Ready + Interactive Fillable
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Kindly Organized</a>
+      <nav class="nav-links">
+        <a href="#preview-grid">See Inside</a>
+        <a href="#free-playbook">Free Setup Guide</a>
+        <a href="#catalog">All 6 Packs</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://kindlyorganized.gumroad.com/l/iiakiy" class="btn btn-sm" onclick="trackCheckout('Header Bundle CTA', 27)">Get Bundle ($27)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Complete 6-Pack Execution Lineup &bull; 55% Off</span>
+          <h1>Turn 90-Day Goals Into Daily Finished Work.</h1>
+          <p class="hero-sub">
+            A distraction-free monochrome planning, deep work, and personal cashflow system built for operators. Print cleanly with zero color ink waste, or type directly inside interactive fillable PDFs.
+          </p>
+          <div class="spec-pills">
+            <span class="pill">US Letter (8.5&times;11) + A4</span>
+            <span class="pill">Print-Ready + Fillable PDFs</span>
+            <span class="pill">GoodNotes &amp; Acrobat Ready</span>
+            <span class="pill">Includes 10-Min Setup Playbook</span>
+          </div>
+          <div class="hero-cta-row">
+            <a href="https://kindlyorganized.gumroad.com/l/iiakiy" class="btn" onclick="trackCheckout('Hero Complete Bundle', 27)">
+              Get Complete Bundle &mdash; $27
+            </a>
+            <a href="#free-playbook" class="btn btn-outline">
+              Get Free Setup Playbook
+            </a>
+          </div>
+          <p class="price-note">
+            <s>$59.99</s> standalone total &rarr; <strong>$27.00 one-time download</strong>. Instant ZIP delivery. No subscriptions.
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/mockups/hero_desk_flatlay.webp" alt="Kindly Organized monochrome printable and fillable planner sheets flat-lay" loading="eager" onerror="this.style.display='none'" />
+          <div class="hero-caption">
+            <span>All 6 Packs Included</span>
+            <span>US Letter + A4 &bull; Print + Fillable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL PAGE THUMBNAIL GRID -->
+    <section id="preview-grid">
+      <div class="container">
+        <div class="sec-head">
+          <h2>See Every Sheet Before You Buy</h2>
+          <p>Filter by pack to inspect the exact monochrome layouts included in both Print-Ready and Interactive Fillable formats.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all">All Sheets</button>
+          <button class="filter-btn" data-filter="pack1">Pack 1: Core Execution (7)</button>
+          <button class="filter-btn" data-filter="pack2">Pack 2: 2027 Calendar</button>
+          <button class="filter-btn" data-filter="pack3">Pack 3: Deep Work</button>
+          <button class="filter-btn" data-filter="pack4">Pack 4: Client &amp; Meetings</button>
+          <button class="filter-btn" data-filter="pack5">Pack 5: Cashflow</button>
+          <button class="filter-btn" data-filter="pack6">Pack 6: Setup + Filled Examples</button>
+        </div>
+
+        <div class="pages-grid" id="thumbContainer">
+          <!-- PACK 1 (7 Sheets) -->
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_daily_plan.webp" alt="Daily Execution Plan" loading="lazy" onerror="this.parentElement.textContent='Daily Plan (Pack 1)'" /></div>
+            <h4>01. Daily Plan</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_weekly_plan.webp" alt="Weekly Execution Plan" loading="lazy" onerror="this.parentElement.textContent='Weekly Plan (Pack 1)'" /></div>
+            <h4>02. Weekly Plan</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_monthly_plan.webp" alt="Monthly Execution Plan" loading="lazy" onerror="this.parentElement.textContent='Monthly Plan (Pack 1)'" /></div>
+            <h4>03. Monthly Plan</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_goal_sprint.webp" alt="Goal Sprint Planner" loading="lazy" onerror="this.parentElement.textContent='Goal Sprint Planner (Pack 1)'" /></div>
+            <h4>04. Goal Sprint Planner</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_project_plan.webp" alt="Project Plan" loading="lazy" onerror="this.parentElement.textContent='Project Plan (Pack 1)'" /></div>
+            <h4>05. Project Plan</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_habit_tracker.webp" alt="Habit Tracker" loading="lazy" onerror="this.parentElement.textContent='Habit Tracker (Pack 1)'" /></div>
+            <h4>06. Habit Tracker</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+          <div class="page-thumb" data-pack="pack1">
+            <div class="thumb-frame"><img src="assets/previews/p1_30day_challenge.webp" alt="30-Day Challenge" loading="lazy" onerror="this.parentElement.textContent='30-Day Challenge (Pack 1)'" /></div>
+            <h4>07. 30-Day Challenge</h4>
+            <small>Pack 1 &bull; Core System</small>
+          </div>
+
+          <!-- PACK 2 (2027 Calendar & Quarterly Sprints) -->
+          <div class="page-thumb" data-pack="pack2">
+            <div class="thumb-frame"><img src="assets/previews/p2_sheet_01.webp" alt="2027 Year at a Glance" loading="lazy" onerror="this.parentElement.textContent='2027 Year at a Glance (Pack 2)'" /></div>
+            <h4>2027 Year at a Glance</h4>
+            <small>Pack 2 &bull; 2027 Calendar</small>
+          </div>
+          <div class="page-thumb" data-pack="pack2">
+            <div class="thumb-frame"><img src="assets/previews/p2_sheet_02.webp" alt="2027 Monthly Calendar Grid" loading="lazy" onerror="this.parentElement.textContent='2027 Monthly Calendars (Pack 2)'" /></div>
+            <h4>12 Monthly Calendars (2027)</h4>
+            <small>Pack 2 &bull; 2027 Calendar</small>
+          </div>
+          <div class="page-thumb" data-pack="pack2">
+            <div class="thumb-frame"><img src="assets/previews/p2_sheet_03.webp" alt="2027 Quarterly Sprint Roadmap" loading="lazy" onerror="this.parentElement.textContent='Quarterly Sprint Roadmap (Pack 2)'" /></div>
+            <h4>Quarterly Sprint Roadmap</h4>
+            <small>Pack 2 &bull; 2027 Calendar</small>
+          </div>
+
+          <!-- PACK 3 (Deep Work, Brain Dump & Reset) -->
+          <div class="page-thumb" data-pack="pack3">
+            <div class="thumb-frame"><img src="assets/previews/p3_sheet_01.webp" alt="Brain Dump & Priority Matrix" loading="lazy" onerror="this.parentElement.textContent='Brain Dump & Priority Matrix (Pack 3)'" /></div>
+            <h4>Brain Dump &amp; Priority Matrix</h4>
+            <small>Pack 3 &bull; Deep Work</small>
+          </div>
+          <div class="page-thumb" data-pack="pack3">
+            <div class="thumb-frame"><img src="assets/previews/p3_sheet_02.webp" alt="30-Minute Time-Blocking Sheet" loading="lazy" onerror="this.parentElement.textContent='30-Min Time-Blocking (Pack 3)'" /></div>
+            <h4>30-Min Time-Blocking</h4>
+            <small>Pack 3 &bull; Deep Work</small>
+          </div>
+          <div class="page-thumb" data-pack="pack3">
+            <div class="thumb-frame"><img src="assets/previews/p3_sheet_03.webp" alt="90-Minute Deep Work Log" loading="lazy" onerror="this.parentElement.textContent='90-Min Deep Work Log (Pack 3)'" /></div>
+            <h4>90-Min Deep Work Log</h4>
+            <small>Pack 3 &bull; Deep Work</small>
+          </div>
+
+          <!-- PACK 4 (Meeting, Client & Decision Execution) -->
+          <div class="page-thumb" data-pack="pack4">
+            <div class="thumb-frame"><img src="assets/previews/p4_sheet_01.webp" alt="Meeting Agenda & Action Items" loading="lazy" onerror="this.parentElement.textContent='Meeting & Action Log (Pack 4)'" /></div>
+            <h4>Meeting &amp; Action Log</h4>
+            <small>Pack 4 &bull; Client &amp; Work</small>
+          </div>
+          <div class="page-thumb" data-pack="pack4">
+            <div class="thumb-frame"><img src="assets/previews/p4_sheet_02.webp" alt="Decision Execution Matrix" loading="lazy" onerror="this.parentElement.textContent='Decision Matrix (Pack 4)'" /></div>
+            <h4>Decision Execution Matrix</h4>
+            <small>Pack 4 &bull; Client &amp; Work</small>
+          </div>
+
+          <!-- PACK 5 (Personal Cashflow & Goal Budget) -->
+          <div class="page-thumb" data-pack="pack5">
+            <div class="thumb-frame"><img src="assets/previews/p5_sheet_01.webp" alt="Monthly Budget & Fixed Bills" loading="lazy" onerror="this.parentElement.textContent='Monthly Budget & Bills (Pack 5)'" /></div>
+            <h4>Monthly Budget &amp; Fixed Bills</h4>
+            <small>Pack 5 &bull; Cashflow</small>
+          </div>
+          <div class="page-thumb" data-pack="pack5">
+            <div class="thumb-frame"><img src="assets/previews/p5_sheet_02.webp" alt="Debt Payoff & Subscription Cut List" loading="lazy" onerror="this.parentElement.textContent='Debt & Subscriptions (Pack 5)'" /></div>
+            <h4>Debt Payoff &amp; Subscriptions</h4>
+            <small>Pack 5 &bull; Cashflow</small>
+          </div>
+
+          <!-- PACK 6 (10-Minute Setup Playbook + Filled Examples) -->
+          <div class="page-thumb" data-pack="pack6">
+            <div class="thumb-frame"><img src="assets/previews/p6_system_map.webp" alt="The 3-Layer System Map" loading="lazy" onerror="this.parentElement.textContent='3-Layer System Map (Pack 6)'" /></div>
+            <h4>The 3-Layer System Map</h4>
+            <small>Pack 6 &bull; Setup Playbook</small>
+          </div>
+          <div class="page-thumb" data-pack="pack6">
+            <div class="thumb-frame"><img src="assets/previews/p6_sunday_workflow.webp" alt="10-Minute Sunday Planning Workflow" loading="lazy" onerror="this.parentElement.textContent='10-Min Sunday Workflow (Pack 6)'" /></div>
+            <h4>10-Min Sunday Workflow</h4>
+            <small>Pack 6 &bull; Setup Playbook</small>
+          </div>
+          <div class="page-thumb" data-pack="pack6">
+            <div class="thumb-frame"><img src="assets/previews/p6_recovery_protocol.webp" alt="Off-Track Recovery Protocol" loading="lazy" onerror="this.parentElement.textContent='Off-Track Recovery (Pack 6)'" /></div>
+            <h4>Off-Track Recovery Protocol</h4>
+            <small>Pack 6 &bull; Setup Playbook</small>
+          </div>
+          <div class="page-thumb" data-pack="pack6">
+            <div class="thumb-frame"><img src="assets/previews/p6_filled_weekly.webp" alt="Filled Example Weekly Plan" loading="lazy" onerror="this.parentElement.textContent='Filled Weekly Plan (Pack 6)'" /></div>
+            <h4>Filled Example: Weekly Plan</h4>
+            <small>Pack 6 &bull; Setup Playbook</small>
+          </div>
+          <div class="page-thumb" data-pack="pack6">
+            <div class="thumb-frame"><img src="assets/previews/p6_filled_daily.webp" alt="Filled Example Daily Brain Dump" loading="lazy" onerror="this.parentElement.textContent='Filled Daily Plan (Pack 6)'" /></div>
+            <h4>Filled Example: Daily Brain Dump</h4>
+            <small>Pack 6 &bull; Setup Playbook</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE LEAD MAGNET (PACK 6) -->
+    <section id="free-playbook">
+      <div class="container">
+        <div class="lead-box">
+          <div>
+            <span class="eyebrow">Free Starter Gift &bull; $7.00 Value</span>
+            <h3>Get the 10-Minute Setup Playbook + Filled Examples Free in Your Inbox</h3>
+            <p>
+              Staring at a blank planner kills momentum. Enter your email to get our complete 8-page Pack 6 manual—including the 3-Layer System Map, 10-Minute Sunday Workflow, Off-Track Recovery Protocol, and 2 filled sample sheets—sent straight to your inbox.
+            </p>
+            <small style="color: var(--ink-muted);">Includes both Print-Ready &amp; Fillable PDFs. Unsubscribe in one click anytime.</small>
+          </div>
+
+          <form class="lead-form" id="leadForm" action="YOUR_EMAIL_PROVIDER_FORM_ACTION_URL" method="POST">
+            <input type="text" name="name" placeholder="First name (optional)" />
+            <input type="email" name="email" placeholder="Enter your email to get Pack 6 free" required />
+            <button type="submit" class="btn">Send Free Playbook Now</button>
+            <div class="lead-status" id="leadStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY IT WORKS -->
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <h2>Built for Execution, Not Decoration</h2>
+          <p>Why operators switch from heavy floral templates to narrow-line monochrome sheets.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-card">
+            <h3>Typical Printable Planners</h3>
+            <ul>
+              <li>&times; Heavy pastel backgrounds drain color printer ink</li>
+              <li>&times; Only ships in one paper size (forces awkward scaling)</li>
+              <li>&times; Flat PDFs you cannot type into on a laptop</li>
+              <li>&times; Blank pages with zero onboarding—abandoned by week 3</li>
+            </ul>
+          </div>
+          <div class="compare-card winner">
+            <h3>Kindly Organized System</h3>
+            <ul>
+              <li>&check; Pure B&amp;W vector rules—crisp printing with zero color ink</li>
+              <li>&check; Both US Letter (8.5&times;11) and A4 ZIPs included</li>
+              <li>&check; Separate Print-Ready + Interactive AcroForm Fillable PDFs</li>
+              <li>&check; Includes 10-Min Sunday Workflow + 15-Min Reset Rules</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED BUYER REVIEWS -->
+    <section id="reviews">
+      <div class="container">
+        <div class="sec-head">
+          <h2>What Operators Say</h2>
+          <p>Feedback from verified Gumroad customers using the Minimalist Execution System.</p>
+        </div>
+        <div class="review-grid">
+          <div class="review-card">
+            <div>
+              <div class="review-meta">
+                <span>01 &bull; Ink &amp; Print Spec</span>
+                <span>100% Monochrome</span>
+              </div>
+              <blockquote>
+                &ldquo;Narrow black-and-white vector rules print sharp on any home laser or inkjet printer without burning through color cartridges.&rdquo;
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>US Letter + A4 Print-Ready</strong>
+              <span>Tested at 100% Actual Size scale</span>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div>
+              <div class="review-meta">
+                <span>02 &bull; Digital Workflow</span>
+                <span>AcroForm + Stylus</span>
+              </div>
+              <blockquote>
+                &ldquo;Separate fillable files let you type directly inside Acrobat, Chrome, or Edge, or duplicate pages endlessly inside GoodNotes and Notability.&rdquo;
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>Interactive Fillable PDFs</strong>
+              <span>Works across Windows, Mac, iPad &amp; Android</span>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div>
+              <div class="review-meta">
+                <span>03 &bull; Day-One Onboarding</span>
+                <span>10-Min Setup</span>
+              </div>
+              <blockquote>
+                &ldquo;Ships with two realistic filled sample sheets and a 15-minute off-track recovery protocol so missing one day never ruins the week.&rdquo;
+              </blockquote>
+            </div>
+            <div class="review-author">
+              <strong>Pack 6 Setup Playbook Included</strong>
+              <span>3-Layer System: 90-Day &rarr; Weekly &rarr; Daily</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAT PROOF -->
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <h2>Print at Home or Type on Any Screen</h2>
+          <p>Every pack ships with separate Print-Ready and Fillable folders in both US Letter and A4.</p>
+        </div>
+        <div class="three-col">
+          <div class="info-card">
+            <img src="assets/mockups/format_print_binder.webp" alt="Printed monochrome planner sheets in binder" loading="lazy" onerror="this.style.display='none'" />
+            <span class="step-num">Format 01 &bull; Print_Ready</span>
+            <h3>100% Scale Home Printing</h3>
+            <p>Print individual sheets or the combined Master PDF at Actual Size in Black &amp; White. Zero form field boxes show up on paper.</p>
+          </div>
+          <div class="info-card">
+            <img src="assets/mockups/format_tablet_fillable.webp" alt="Interactive fillable PDF on tablet and desktop" loading="lazy" onerror="this.style.display='none'" />
+            <span class="step-num">Format 02 &bull; Fillable</span>
+            <h3>Desktop &amp; Tablet Ready</h3>
+            <p>Type directly in Adobe Acrobat, Chrome, or Edge, or import the Master PDF into GoodNotes, Notability, or Xodo with a stylus.</p>
+          </div>
+          <div class="info-card">
+            <span class="step-num">Format 03 &bull; 10-Min Setup</span>
+            <h3>Zero Blank-Page Friction</h3>
+            <p>Follow the 8-page Setup Playbook and two filled sample sheets on day one so your weekly execution rhythm sticks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL 6-PACK CATALOG -->
+    <section id="catalog">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Get the Complete Bundle or Pick an Individual Pack</h2>
+          <p>Save 55% ($32.99 off) when you grab all six packs together, or start with a single focused pack.</p>
+        </div>
+
+        <div class="pack-grid">
+          <div class="pack-card featured">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Best Value &bull; All 6 Packs</span>
+                <span class="pack-price">$27.00</span>
+              </div>
+              <h3>Complete Minimalist Execution Bundle</h3>
+              <p>Includes Packs 1 through 6 ($59.99 value): Core Productivity (7 sheets), 2027 Calendar &amp; Sprints, Deep Work Toolkit, Meetings &amp; Clients, Personal Cashflow, and the 8-page 10-Minute Setup Playbook.</p>
+            </div>
+            <a href="https://kindlyorganized.gumroad.com/l/iiakiy" class="btn" onclick="trackCheckout('Catalog Complete Bundle', 27)">Get All 6 Packs ($27)</a>
+          </div>
+
+          <div class="pack-card">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Pack 01 &bull; 7 Sheets + Master</span>
+                <span class="pack-price">$7.99</span>
+              </div>
+              <h3>Minimalist Productivity &amp; Goal Execution System</h3>
+              <p>Daily Plan, Weekly Plan, Monthly Plan, Goal Sprint Planner, Project Plan, Habit Tracker, and 30-Day Challenge.</p>
+            </div>
+            <a href="ADD_PACK1_GUMROAD_URL" class="btn btn-outline" onclick="trackCheckout('Pack 1 Individual', 7.99)">Buy Pack 1 ($7.99)</a>
+          </div>
+
+          <div class="pack-card">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Pack 02 &bull; US Letter + A4</span>
+                <span class="pack-price">$12.00</span>
+              </div>
+              <h3>2027 Printable &amp; Fillable Calendar + Quarterly Sprints</h3>
+              <p>Full 2027 year-at-a-glance, 12 monthly calendars, and quarterly milestone sprint planning sheets.</p>
+            </div>
+            <a href="ADD_PACK2_GUMROAD_URL" class="btn btn-outline" onclick="trackCheckout('Pack 2 Individual', 12)">Buy Pack 2 ($12.00)</a>
+          </div>
+
+          <div class="pack-card">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Pack 03 &bull; US Letter + A4</span>
+                <span class="pack-price">$9.00</span>
+              </div>
+              <h3>Deep Work, Brain Dump &amp; Reset Toolkit</h3>
+              <p>Brain dump triage, priority matrix, 30-minute time-blocking, 90-minute focus sprint log, and off-track reset.</p>
+            </div>
+            <a href="ADD_PACK3_GUMROAD_URL" class="btn btn-outline" onclick="trackCheckout('Pack 3 Individual', 9)">Buy Pack 3 ($9.00)</a>
+          </div>
+
+          <div class="pack-card">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Pack 04 &bull; US Letter + A4</span>
+                <span class="pack-price">$12.00</span>
+              </div>
+              <h3>Meeting, Client &amp; Decision Execution Pack</h3>
+              <p>Structured meeting agendas, action-item handoffs, project tracking, and high-stakes decision execution sheets.</p>
+            </div>
+            <a href="ADD_PACK4_GUMROAD_URL" class="btn btn-outline" onclick="trackCheckout('Pack 4 Individual', 12)">Buy Pack 4 ($12.00)</a>
+          </div>
+
+          <div class="pack-card">
+            <div>
+              <div class="pack-top">
+                <span class="pack-tag">Pack 05 &bull; US Letter + A4</span>
+                <span class="pack-price">$12.00</span>
+              </div>
+              <h3>Personal Cashflow &amp; Goal Budget Pack</h3>
+              <p>Monthly budget &amp; fixed bills, sinking funds, subscription cut list, project expense log, debt payoff, and net worth.</p>
+            </div>
+            <a href="ADD_PACK5_GUMROAD_URL" class="btn btn-outline" onclick="trackCheckout('Pack 5 Individual', 12)">Buy Pack 5 ($12.00)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What paper sizes and file formats do I get?</summary>
+            <p>Every pack includes both US Letter (8.5 x 11 in) and A4 (210 x 297 mm) archives. Inside each size you get Print-Ready PDFs (individual sheets + combined Master PDF) and Interactive Fillable AcroForm PDFs (individual sheets + combined Master PDF).</p>
+          </details>
+          <details>
+            <summary>How do I save typed entries in the Fillable PDFs?</summary>
+            <p>Open any PDF from the Fillable folder in Adobe Acrobat Reader, Google Chrome, or Microsoft Edge. Type into the fields and click checkboxes, then choose File &rarr; Save (or Download &rarr; With your changes in Chrome/Edge). On iPad/Android, import the Master PDF into GoodNotes, Notability, or Xodo.</p>
+          </details>
+          <details>
+            <summary>Are physical planners or binders shipped?</summary>
+            <p>No. All Kindly Organized products are instant digital PDF downloads. Nothing is shipped physically, and you can reprint pages as many times as you need for personal use.</p>
+          </details>
+          <details>
+            <summary>What is your refund and license policy?</summary>
+            <p>All files are licensed for personal use only (commercial resale or redistribution is prohibited). Because these are instant digital downloads, all sales are final and no refunds or exchanges are offered. If you ever have a download issue, reply to your receipt email for a fresh link.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div><strong>Kindly Organized</strong> &mdash; Minimalist Printable &amp; Fillable Execution Systems.</div>
+      <div>Instant Digital Downloads &bull; Personal Use Only &bull; All Digital Sales Final</div>
+    </div>
+  </footer>
+
+  <script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const thumbs = document.querySelectorAll('.page-thumb');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.filter;
+        thumbs.forEach(card => {
+          card.style.display = (target === 'all' || card.dataset.pack === target) ? 'block' : 'none';
+        });
+      });
+    });
+
+    const leadForm = document.getElementById('leadForm');
+    const leadStatus = document.getElementById('leadStatus');
+    leadForm.addEventListener('submit', function(e) {
+      if (leadForm.action.includes('YOUR_EMAIL_PROVIDER_FORM_ACTION_URL')) {
+        e.preventDefault();
+        leadStatus.textContent = 'Connect your Brevo or MailerLite form URL in index.html to activate automated inbox delivery.';
+        return;
+      }
+      if (typeof gtag === 'function') {
+        gtag('event', 'lead_signup', {
+          event_category: 'lead_magnet',
+          event_label: 'Pack 6 Free Setup Playbook'
+        });
+      }
+    });
+  </script>
+</body>
+</html>
