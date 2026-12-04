@@ -950,34 +950,56 @@
   </footer>
 
   <script>
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const thumbs = document.querySelectorAll('.page-thumb');
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const target = btn.dataset.filter;
-        thumbs.forEach(card => {
-          card.style.display = (target === 'all' || card.dataset.pack === target) ? 'block' : 'none';
-        });
-      });
-    });
+(function () {
+  const form = document.getElementById("leadForm");
+  const statusEl = document.getElementById("leadStatus");
+  if (!form) return;
 
-    const leadForm = document.getElementById('leadForm');
-    const leadStatus = document.getElementById('leadStatus');
-    leadForm.addEventListener('submit', function(e) {
-      if (leadForm.action.includes('YOUR_EMAIL_PROVIDER_FORM_ACTION_URL')) {
-        e.preventDefault();
-        leadStatus.textContent = 'Connect your Brevo or MailerLite form URL in index.html to activate automated inbox delivery.';
-        return;
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const emailInput = form.querySelector('input[name="email_address"]') || form.querySelector('input[type="email"]');
+    const nameInput = form.querySelector('input[name="first_name"]') || form.querySelector('input[type="text"]');
+    const email = emailInput ? emailInput.value.trim() : "";
+    const firstName = nameInput ? nameInput.value.trim() : "";
+
+    if (!email) {
+      if (statusEl) statusEl.textContent = "Please enter your email address.";
+      return;
+    }
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
+    if (statusEl) statusEl.textContent = "Sending confirmation email...";
+
+    try {
+      const body = new URLSearchParams();
+      body.append("email_address", email);
+      if (firstName) body.append("first_name", firstName);
+
+      await fetch(form.action, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: body.toString()
+      });
+
+      if (typeof gtag === "function") {
+        gtag("event", "lead_signup", { method: "kit_form_10283706" });
       }
-      if (typeof gtag === 'function') {
-        gtag('event', 'lead_signup', {
-          event_category: 'lead_magnet',
-          event_label: 'Pack 6 Free Setup Playbook'
-        });
+
+      if (statusEl) {
+        statusEl.textContent = "Almost done. Check your inbox (and Spam/Promotions) and click the confirmation button to download Pack 6.";
       }
-    });
-  </script>
+      form.reset();
+    } catch (err) {
+      if (statusEl) {
+        statusEl.textContent = "Could not submit right now. Please try again in a moment.";
+      }
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+  });
+})();
+</script>
 </body>
 </html>
